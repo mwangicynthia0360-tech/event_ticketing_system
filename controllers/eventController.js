@@ -1,4 +1,4 @@
-import { events } from '../config/database.js';
+import { events } from '../db/database.js';
 
 //Get all events
 export const getAllEvents = (req, res) => {

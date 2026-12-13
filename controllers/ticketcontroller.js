@@ -1,5 +1,5 @@
 
-import { tickets, users, events } from '../config/database.js';
+import { tickets, users, events } from '../db/database.js';
 
 //Get all tickets
 export const getAllTickets = (req, res) => {

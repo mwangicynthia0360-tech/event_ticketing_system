@@ -1,5 +1,5 @@
 
-import { users } from '../config/database.js';
+import { users } from '../db/database.js';
 
 //Get all users
 export const getAllUsers = (req, res) => {

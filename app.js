@@ -21,7 +21,7 @@ app.get('/', (req, res) => {
 
 // Temporary database test route
 app.get('/api/data', async (req, res) => {
-    const { users, events, tickets } = await import('./config/database.js');
+    const { users, events, tickets } = await import('./db/database.js');
 
     res.json({
         users,
